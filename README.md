@@ -6,3 +6,4 @@ Repository lưu bài tập các chương môn IN421109.
 
 - `chuong1/` — Phân tích yêu cầu và Domain Modeling EduHub (User Stories, sơ đồ lớp Mermaid, 5 class Domain và demo console)
 - `chuong2/` — Refactoring EduHub với SOLID và Design Patterns (Factory, Decorator, Strategy, Observer)
+- `chuong3/` — Clean Architecture 4 lớp và REST API cơ bản cho EduHub (In-Memory Repository, CQRS handler, Controller, Swagger và unit test với Moq)
