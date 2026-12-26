@@ -1,0 +1,14 @@
+using Microsoft.AspNetCore.Identity;
+
+namespace EduHub.Infrastructure.Persistence;
+
+public class AppUser : IdentityUser<Guid>
+{
+    public string DisplayName { get; set; } = string.Empty;
+}
+
+public class AppRole : IdentityRole<Guid>
+{
+    public AppRole() { }
+    public AppRole(string name) : base(name) { }
+}
