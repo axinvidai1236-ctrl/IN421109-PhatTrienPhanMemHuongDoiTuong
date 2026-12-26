@@ -43,7 +43,3 @@ cp .env.example .env
 docker compose up -d --build
 curl http://localhost:8080/healthz
 ```
-
-## Nộp bài
-
-Làm trên nhánh riêng, commit theo Conventional Commits, mở Pull Request về `main` với mô tả what, why, how to test.
